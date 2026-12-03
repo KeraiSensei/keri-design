@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmur, AI crowd ad testing · Keri Design</title>
+<meta name="description" content="Brand, simulation app and reports for a service that tests ad creatives on 1,000 AI agents.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Unbounded:wght@400;500&family=Big+Shoulders+Display:wght@700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="case.css"><link rel="stylesheet" href="murmur.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="case-page murmur-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="logo" href="../index.html" aria-label="Keri Design, home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><rect x="3" y="9" width="3" height="14" rx="1.5"/><rect x="9" y="5" width="3" height="22" rx="1.5"/><rect x="15" y="3" width="3" height="26" rx="1.5"/><rect x="21" y="5" width="3" height="22" rx="1.5"/><rect x="27" y="9" width="3" height="14" rx="1.5"/></g></svg>
+    <span>keri design</span>
+  </a>
+  <nav class="nav-links" aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#services">Services</a></nav>
+  <a class="nav-cta" href="../index.html#contact"><span class="dot" aria-hidden="true"></span>Contact</a>
+</header>
+<main id="main">
+<section class="mm-hero">
+  <div class="wrap mm-g">
+    <div>
+      <a class="back-link" href="../index.html#work">← All work</a>
+      <p class="mm-eyebrow">Case study · AI ad testing</p>
+      <h1 class="c-title">Murmur. <em>See where the eyes burn.</em></h1>
+      <p class="c-lead">A thousand simulated people scroll past your ad before you pay for real ones. You see who stopped, who read, who clicked, and which words made them doubt it.</p>
+      <div class="mm-ctr"><b id="ctr">0.0%</b><span>predicted CTR<br><span id="cnt">0</span> / 1,000 agents · US · M 25-34</span></div>
+    </div>
+    <div class="vf" id="vf" aria-hidden="true">
+      <img class="vf-img" src="img/ms-ad3.jpg" alt="">
+      <canvas class="heat" id="heat" width="256" height="256"></canvas>
+      <div class="vf-raw" style="background-image:url(img/ms-ad3.jpg)"></div>
+      <span class="vf-c a"></span><span class="vf-c b"></span><span class="vf-c c"></span><span class="vf-c d"></span>
+      <div class="vf-top"><span class="rec">SCANNING</span><span class="vf-n">CREATIVE A · <b>BLACK FRIDAY</b></span></div>
+      <div class="vf-bot"><span>HOVER TO SEE THE RAW AD</span><span>SEED 4471</span></div>
+      <div class="vf-scale"><span style="top:4%">CLICK</span><span style="top:50%">READ</span><span style="top:96%">SWIPE</span></div>
+      <span class="tagx hot" style="left:52%;top:5%" data-at="420">"dark side"<small>89 AGENTS HOOKED</small></span>
+      <span class="tagx hot" style="left:58%;top:58%" data-at="620">"25% off"<small>74 AGENTS HOOKED</small></span>
+      <span class="tagx cold" style="left:22%;top:86%" data-at="820">"tap to redeem"<small>8 RED FLAGS</small></span>
+      <div class="thought" style="left:-14%;top:30%" data-at="560"><i>READ · AGENT 0388</i>Ooh, dark burger looks kinda cool. 25% off? Where's this from?</div>
+      <div class="thought" style="left:-8%;top:66%" data-at="900"><i>SWIPE · AGENT 0712</i>Looks like a burger ad. Not interested right now.</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="nda"><span class="nda-i">NDA</span>This is a real project under NDA. The client name and brand are replaced with a placeholder, Murmur. Screens, metrics and the agent model are real; the numbers come from the product's own demo run.</p>
+    <dl class="c-facts">
+      <div><dt>Industry</dt><dd>AI, performance marketing</dd></div>
+      <div><dt>Platform</dt><dd>Web app</dd></div>
+      <div><dt>Scope</dt><dd>Brand, UX/UI, data viz</dd></div>
+      <div><dt>Client</dt><dd>Under NDA</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="c-shot mm-shot">
+  <div class="wrap"><div class="frame mm-dash rv" id="dash">
+    <div class="db-top"><span class="db-logo"><i></i>murmur</span><span class="db-crumb">Tests / <b>Black Friday burger</b> / Creative A</span><span class="db-bal">Balance <b>$38.00</b></span><span class="db-btn">New test</span></div>
+    <div class="db-g">
+      <div class="db-col">
+        <div class="db-card db-cr"><div class="db-th"><img src="img/ms-ad3.jpg" alt=""><canvas class="heat" data-spots="a" width="128" height="128"></canvas></div>
+          <div class="db-aud"><span>US</span><span>Male</span><span>25-34</span><span>1,000 agents</span></div></div>
+        <div class="db-card"><h4>Cognitive scores</h4>
+          <div class="sc"><span>Hook</span><i style="--v:.35"></i><b>3.5</b></div>
+          <div class="sc ice"><span>Bullshit</span><i style="--v:.19"></i><b>1.9</b></div>
+          <div class="sc"><span>Relevance</span><i style="--v:.5"></i><b>5.0</b></div></div>
+      </div>
+      <div class="db-col db-mid">
+        <div class="db-card db-ctr"><h4>Predicted CTR</h4><div class="g"><svg viewBox="0 0 200 110"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#5b2bd6"/><stop offset=".5" stop-color="#ff2e88"/><stop offset="1" stop-color="#ffc23d"/></linearGradient></defs><path d="M14 100a86 86 0 0 1 172 0" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="14" stroke-linecap="round"/><path class="g-arc" d="M14 100a86 86 0 0 1 172 0" fill="none" stroke="url(#gg)" stroke-width="14" stroke-linecap="round" pathLength="100"/></svg><b>1.1%</b><span>Above the 0.9% food delivery benchmark</span></div></div>
+        <div class="db-card"><h4>Attention funnel</h4>
+          <div class="fn"><span>Saw it</span><i style="--v:1"></i><b>1,000</b></div>
+          <div class="fn"><span>Stopped and read</span><i style="--v:.118"></i><b>118</b></div>
+          <div class="fn hot"><span>Clicked</span><i style="--v:.011"></i><b>11</b></div>
+          <div class="em"><span style="flex:70">Indifference 70%</span><span style="flex:28">Interest 28%</span><span style="flex:2"></span></div></div>
+      </div>
+      <div class="db-col">
+        <div class="db-card"><h4>What hooked them</h4><p class="ph hot"><span>dark side</span><b>89</b></p><p class="ph hot"><span>25% off</span><b>74</b></p><p class="ph hot"><span>this friday</span><b>41</b></p>
+          <h4 class="mt">What made them doubt</h4><p class="ph ice"><span>dark side</span><b>15</b></p><p class="ph ice"><span>tap to redeem</span><b>8</b></p></div>
+        <div class="db-card"><h4>Who clicked</h4><p class="kv"><span>FOMO-driven</span><b>45%</b></p><p class="kv"><span>Impulsive buyer</span><b>18%</b></p><p class="kv"><span>Cautious researcher</span><b>18%</b></p><p class="kv dim"><span>Low income share</span><b>55%</b></p></div>
+      </div>
+    </div>
+  </div>
+  <p class="cap">Results for one creative. Heat on the ad, the funnel from glance to click, the words that hooked or worried people, and who the clickers were.</p></div>
+</section>
+
+<section class="mm-swarm">
+  <div class="wrap">
+    <h2 class="h2">One thousand people. <span class="hl">Eleven clicks.</span></h2>
+    <p class="mm-lede">Every dot is one agent with an age, an income, interests and a reason to be on their phone right now. Scroll down and the crowd sorts itself by what it did with the ad.</p>
+  </div>
+  <div class="sw-stage" id="swarm" aria-hidden="true"><canvas></canvas>
+    <div class="sw-lab"><div><b>871</b><span>Swiped past</span></div><div><b>118</b><span>Stopped and read</span></div><div class="hot"><b>11</b><span>Clicked</span></div></div>
+  </div>
+</section>
+
+<section class="c-sec">
+  <div class="wrap bf mm-bf">
+    <div class="bf-l"><h2 class="h2">Know before <span class="hl">you pay.</span></h2>
+      <p class="mm-lede">A real test buys traffic and waits days for a verdict. Murmur answers in about twenty seconds, for two dollars a creative, before the budget goes anywhere.</p></div>
+    <div class="bf-r">
+      <div><b>Agents, not averages</b><p>Each agent is built from census-style data for its country: age, income in local currency, education, data costs, what it is doing while it scrolls.</p></div>
+      <div><b>A glance, then a read</b><p>First a 1.5 second glance scores the hook. Only agents who stop go on to read, and then a bullshit meter and relevance score decide the click.</p></div>
+      <div><b>Same crowd for every creative</b><p>A seeded pool puts the exact same thousand people in front of A, B and C, so the difference is the ad and not the sample.</p></div>
+      <div><b>Checked against real campaigns</b><p>An admin calibration tool tunes the model per country and age against CTRs from real ad accounts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="c-sec mm-ag">
+  <div class="wrap">
+    <h2 class="h2">Meet <span class="hl">the crowd.</span></h2>
+    <div class="dos">
+      <article class="ds rv" style="--i:0"><div class="ds-h"><span class="ds-av" style="--h1:#ffc23d;--h2:#ff2e88"></span><div><b>Agent 0388</b><em>29 · Austin, US</em></div><span class="ds-act hot">Read</span></div>
+        <dl><div><dt>Income</dt><dd>$4,200 / mo</dd></div><div><dt>Personality</dt><dd>FOMO-driven</dd></div><div><dt>Right now</dt><dd>On the bus home</dd></div><div><dt>Interests</dt><dd>Sneakers, NBA, food trucks</dd></div></dl>
+        <div class="ds-m"><p><span>Skepticism</span><i style="--v:.4"></i></p><p><span>Credulity</span><i style="--v:.21"></i></p><p><span>Hook</span><i style="--v:.7"></i></p></div>
+        <q>Ooh, dark burger looks kinda cool. 25% off? Where's this from?</q></article>
+      <article class="ds rv" style="--i:1"><div class="ds-h"><span class="ds-av" style="--h1:#ff2e88;--h2:#5b2bd6"></span><div><b>Agent 0712</b><em>33 · Columbus, US</em></div><span class="ds-act">Swiped</span></div>
+        <dl><div><dt>Income</dt><dd>$5,800 / mo</dd></div><div><dt>Personality</dt><dd>Cautious researcher</dd></div><div><dt>Right now</dt><dd>Lunch break at work</dd></div><div><dt>Interests</dt><dd>Fantasy football, grilling</dd></div></dl>
+        <div class="ds-m"><p><span>Skepticism</span><i style="--v:.7"></i></p><p><span>Credulity</span><i style="--v:.12"></i></p><p><span>Hook</span><i style="--v:.3"></i></p></div>
+        <q>Looks like a burger ad. Not interested right now.</q></article>
+      <article class="ds rv" style="--i:2"><div class="ds-h"><span class="ds-av" style="--h1:#fff6d8;--h2:#ffc23d"></span><div><b>Agent 0941</b><em>26 · Phoenix, US</em></div><span class="ds-act click">Clicked</span></div>
+        <dl><div><dt>Income</dt><dd>$2,900 / mo</dd></div><div><dt>Personality</dt><dd>Impulsive buyer</dd></div><div><dt>Right now</dt><dd>On the couch, late evening</dd></div><div><dt>Interests</dt><dd>Gaming, streetwear, delivery apps</dd></div></dl>
+        <div class="ds-m"><p><span>Skepticism</span><i style="--v:.3"></i></p><p><span>Credulity</span><i style="--v:.34"></i></p><p><span>Hook</span><i style="--v:.85"></i></p></div>
+        <q>That burger looks good. 25% off is nice.</q></article>
+    </div>
+  </div>
+</section>
+
+<section class="c-sec mm-ab">
+  <div class="wrap">
+    <h2 class="h2">Three creatives, <span class="hl">one crowd.</span></h2>
+    <div class="abc">
+      <figure class="ab win rv"><div class="ab-im"><img src="img/ms-ad3.jpg" alt="Creative A"><canvas class="heat" data-spots="a" width="128" height="128"></canvas><span class="ab-l">A</span><span class="ab-w">Winner</span></div>
+        <figcaption><b>1.1%</b><span>118 read · 11 clicked</span><p class="ph hot"><span>dark side</span><b>89</b></p><p class="ph ice"><span>tap to redeem</span><b>8</b></p></figcaption></figure>
+      <figure class="ab rv"><div class="ab-im"><img src="img/ms-ad2.jpg" alt="Creative B"><canvas class="heat" data-spots="b" data-n="420" width="128" height="128"></canvas><span class="ab-l">B</span></div>
+        <figcaption><b>0.2%</b><span>32 read · 2 clicked</span><p class="ph hot"><span>treat yourself</span><b>42</b></p><p class="ph ice"><span>order now</span><b>19</b></p></figcaption></figure>
+      <figure class="ab rv"><div class="ab-im"><img src="img/ms-ad1.jpg" alt="Creative C"><canvas class="heat" data-spots="c" data-n="190" width="128" height="128"></canvas><span class="ab-l">C</span></div>
+        <figcaption><b>0.0%</b><span>3 read · 0 clicked</span><p class="ph hot"><span>black friday</span><b>34</b></p><p class="ph ice"><span>order now</span><b>24</b></p></figcaption></figure>
+    </div>
+    <blockquote class="mm-why"><span>Winner analysis</span>Creative A balanced intrigue with a clear offer: the headline made people curious, the discount told them why to tap. B and C led with the deal and read like every other Black Friday ad.</blockquote>
+  </div>
+</section>
+
+<section class="c-sec mm-wo">
+  <div class="wrap mm-wo-g">
+    <div><h2 class="h2">How fast <span class="hl">it burns out.</span></h2>
+      <p class="mm-lede">The winner is fragile. By the tenth time the same person sees it, A keeps a third of its pull. The report says so up front, so the next creative is ready before CTR drops.</p>
+      <div class="wo-k"><div><b>-68%</b><span>A by the 10th view</span></div><div><b>-60%</b><span>B by the 10th view</span></div></div></div>
+    <figure class="wo rv"><svg viewBox="0 0 560 320" aria-label="Wear-out curves: A falls from 1.1% to 0.35%, B from 0.2% to 0.08%">
+      <defs><linearGradient id="wa" x1="0" x2="1"><stop offset="0" stop-color="#ffd23d"/><stop offset=".5" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ff2e88"/></linearGradient><linearGradient id="wf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a1a" stop-opacity=".35"/><stop offset="1" stop-color="#ff2e88" stop-opacity="0"/></linearGradient></defs>
+      <g class="wo-grid"><line x1="40" x2="540" y1="40" y2="40"/><line x1="40" x2="540" y1="120" y2="120"/><line x1="40" x2="540" y1="200" y2="200"/><line x1="40" x2="540" y1="280" y2="280"/></g>
+      <g class="wo-ax"><text x="32" y="44" text-anchor="end">1.2%</text><text x="32" y="124" text-anchor="end">0.8%</text><text x="32" y="204" text-anchor="end">0.4%</text><text x="32" y="284" text-anchor="end">0</text>
+      <text x="40" y="306">1st view</text><text x="262" y="306">5th</text><text x="540" y="306" text-anchor="end">10th</text></g>
+      <path d="M40 60 L151 110 L262 148 L373 178 L540 210 L540 280 L40 280Z" fill="url(#wf)"/>
+      <path class="wo-a" d="M40 60 L151 110 L262 148 L373 178 L540 210" fill="none" stroke="url(#wa)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/>
+      <path class="wo-b" d="M40 240 L151 252 L262 260 L373 264 L540 264" fill="none" stroke="#6ff3ff" stroke-width="2.5" stroke-dasharray="6 6"/>
+      <circle cx="40" cy="60" r="6" fill="#ffd23d"/><circle cx="540" cy="210" r="6" fill="#ff2e88"/>
+      <text class="wo-l" x="52" y="52">A · 1.10%</text><text class="wo-l" x="532" y="200" text-anchor="end">0.35%</text><text class="wo-l ice" x="52" y="232">B · 0.20%</text>
+    </svg></figure>
+  </div>
+</section>
+
+<section class="c-sec c-brand">
+  <div class="wrap">
+    <h2 class="h2">Heat is attention. <span class="hl">Ice is doubt.</span></h2>
+    <div class="mb">
+      <div class="mb-logo"><span class="mb-dot"></span><b>murmur</b><small>A murmuration is a flock of starlings moving as one, and the low sound of a crowd. The mark is a single heat spot: the place where a thousand glances land.</small></div>
+      <div class="mb-ramp"><span style="background:#1b1464">#1B1464<em>Swipe</em></span><span style="background:#5b2bd6">#5B2BD6</span><span style="background:#ff2e88">#FF2E88<em>Read</em></span><span style="background:#ff7a1a">#FF7A1A</span><span style="background:#ffc23d;color:#160a00">#FFC23D<em>Click</em></span><span class="ice" style="background:#6ff3ff;color:#06222a">#6FF3FF<em>Doubt</em></span></div>
+      <div class="mb-ty"><div><span>Display</span><b class="t1">BIG SHOULDERS</b><em>Headlines and numbers. Condensed, loud, built for big CTRs.</em></div><div><span>Data</span><b class="t2">JetBrains Mono</b><em>Agent IDs, counts, labels, the scanner HUD.</em></div><div><span>Text</span><b class="t3">Inter</b><em>Agent thoughts and body copy.</em></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="c-sec">
+  <div class="wrap">
+    <h2 class="h2">What we <span class="hl">delivered.</span></h2>
+    <div class="sg mm-sg">
+      <div class="sg-c"><b>Research</b><p>Interviews with media buyers, a review of creative testing tools and of how teams pick ads today.</p></div>
+      <div class="sg-c"><b>Brand identity</b><p>Name, heat-spot mark, the thermal palette with ice for doubt, type and the scanner HUD language.</p></div>
+      <div class="sg-c"><b>Landing page</b><p>Hero with a live scan, how it works, ROI calculator, comparison with real tests, pricing and FAQ.</p></div>
+      <div class="sg-c"><b>Test setup</b><p>Upload or paste a creative, pick country, age and gender, compare up to three creatives at once.</p></div>
+      <div class="sg-c"><b>Live simulation</b><p>Streaming progress with batches, live hook and bullshit averages and the crowd filling in.</p></div>
+      <div class="sg-c"><b>Results and reports</b><p>Heatmap, funnel, phrases, emotions, clicker profile, age split, wear-out curve, winner analysis.</p></div>
+      <div class="sg-c"><b>Billing</b><p>Pay-per-test credits, packs and a balance that is always visible before a run.</p></div>
+      <div class="sg-c"><b>Admin and calibration</b><p>Model overrides by country and age, sensitivity analysis and bias checks against real campaigns.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta c-next">
+  <div class="wrap">
+    <p class="eyebrow">Have a project?</p>
+    <h2 class="cta-title">Let's make yours<br><span class="hl">impossible to ignore.</span></h2>
+    <a class="btn btn-light big" href="mailto:hello@keri.design">hello@keri.design <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-bottom"><span>© 2026 Keri Design</span><span>Made in Ukraine</span></div></footer>
+<script>
+const nav=document.getElementById('nav');const f=()=>nav.classList.toggle('scrolled',scrollY>24);addEventListener('scroll',f,{passive:true});f();
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* thermal engine: gaze points accumulate into a density field, coloured with the brand ramp */
+const SPOTS={a:[[.72,.18,.11,.30],[.38,.48,.10,.26],[.74,.62,.10,.22],[.5,.9,.08,.07],[.2,.15,.1,.05]],
+ b:[[.5,.1,.1,.3],[.5,.4,.08,.35],[.5,.76,.1,.25]],c:[[.3,.14,.1,.35],[.3,.5,.1,.3],[.72,.5,.09,.2]]};
+const RAMP=[[0,0,0,0],[27,20,100,140],[91,43,214,200],[255,46,136,235],[255,122,26,250],[255,210,61,255],[255,246,216,255]];
+const PAL=new Uint8ClampedArray(1024);for(let i=0;i<256;i++){const v=i/255*(RAMP.length-1),j=Math.floor(v),fr=v-j,A=RAMP[j],B=RAMP[Math.min(j+1,RAMP.length-1)];for(let k=0;k<4;k++)PAL[i*4+k]=A[k]+(B[k]-A[k])*fr}
+function Heat(cv,key,seed){const N=cv.width,x=cv.getContext('2d'),D0=new Float32Array(N*N),sc=N/256,SG=10*sc,R3=Math.ceil(3*SG),KR=[];
+ for(let dy=-R3;dy<=R3;dy++)for(let dx=-R3;dx<=R3;dx++)KR.push(Math.exp(-(dx*dx+dy*dy)/(2*SG*SG)));
+ let s=seed||4471;const r=()=>(s=s*16807%2147483647)/2147483647,gs=()=>{let u=0;for(let i=0;i<4;i++)u+=r();return (u-2)/2};const sp=SPOTS[key];
+ const img=x.createImageData(N,N),ID=img.data,K=18;
+ return{add(n){for(let i=0;i<n;i++){let t=r(),a=0,p=null;for(const q of sp){a+=q[3];if(t<a){p=q;break}}let px,py;if(p){px=(p[0]+gs()*p[2]*3)*N;py=(p[1]+gs()*p[2]*3)*N}else{px=r()*N;py=r()*N}px|=0;py|=0;let k=0;
+  for(let dy=-R3;dy<=R3;dy++){const yy=py+dy;for(let dx=-R3;dx<=R3;dx++,k++){const xx=px+dx;if(xx<0||yy<0||xx>=N||yy>=N)continue;D0[yy*N+xx]+=KR[k]}}}},
+  paint(){for(let i=0;i<N*N;i++){const q=((1-Math.exp(-D0[i]/K))*255|0)*4;ID[i*4]=PAL[q];ID[i*4+1]=PAL[q+1];ID[i*4+2]=PAL[q+2];ID[i*4+3]=PAL[q+3]}x.putImageData(img,0,0)}}}
+const io=(els,fn,th=.25)=>{if(RM||!('IntersectionObserver' in window)){els.forEach(fn);return}const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){o.unobserve(e.target);fn(e.target)}}),{threshold:th});els.forEach(e=>o.observe(e))};
+/* hero scan */
+(()=>{const vf=document.getElementById('vf'),h=Heat(document.getElementById('heat'),'a'),ctr=document.getElementById('ctr'),cnt=document.getElementById('cnt'),marks=[...vf.querySelectorAll('[data-at]')];
+ const CL=[37,121,190,260,333,402,488,560,671,790,905];let n=0;
+ const show=k=>{marks.forEach(m=>{if(k>=+m.dataset.at)m.classList.add('on')});cnt.textContent=k.toLocaleString('en');ctr.textContent=(k?CL.filter(v=>v<=k).length/k*100:0).toFixed(1)+'%'};
+ const tick=()=>{const st=n<200?4:9;h.add(st);n=Math.min(1000,n+st);h.paint();show(n);if(n<1000)requestAnimationFrame(tick)};
+ if(RM){h.add(1000);h.paint();show(1000)}else io([vf],tick,.3);
+ vf.addEventListener('pointermove',e=>{const b=vf.getBoundingClientRect();vf.style.setProperty('--mx',(e.clientX-b.left)+'px');vf.style.setProperty('--my',(e.clientY-b.top)+'px')});})();
+/* small heat maps */
+document.querySelectorAll('canvas.heat[data-spots]').forEach((c,i)=>{const h=Heat(c,c.dataset.spots,4471);h.add(+(c.dataset.n||1000));h.paint()});
+/* reveal */
+io([...document.querySelectorAll('.rv')],e=>e.classList.add('in'),.2);
+/* swarm: 1000 agents sort into swipe / read / click as the section scrolls through */
+(()=>{const st=document.getElementById('swarm');if(!st)return;const cv=st.querySelector('canvas'),x=cv.getContext('2d');let W,H,P=[];let s=11;const r=()=>(s=s*16807%2147483647)/2147483647;
+ const G=[[871,.2,'rgba(122,92,255,.75)',1.7],[118,.55,'#ff2e88',2.6],[11,.86,'#ffc23d',5]];
+ function build(){const dpr=Math.min(2,devicePixelRatio||1);W=st.clientWidth;H=st.clientHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);P=[];
+  const sp=Math.min(W/86,7.2);G.forEach(([n,cx,col,rad],gi)=>{for(let i=0;i<n;i++){const a=i*2.39996,d=Math.sqrt(i+.5)*sp*(gi==2?3.2:gi==1?1.45:1);
+   const t=r()*6.283,u=Math.pow(r(),.5);P.push({sx:W*.5+Math.cos(t)*u*W*.46+Math.sin(t*3)*30,sy:H*.46+Math.sin(t)*u*H*.36,tx:W*cx+Math.cos(a)*d,ty:H*.44+Math.sin(a)*d,c:col,rd:rad,ph:r()*6.283,dl:r()*.35})}})}
+ let p=0,goal=0,run=false;
+ function prog(){const b=st.getBoundingClientRect();goal=RM?1:Math.max(0,Math.min(1,(innerHeight*.85-b.top)/(b.height*.9)))}
+ function draw(tm){p+=(goal-p)*.08;x.clearRect(0,0,W,H);const tt=tm/1000;
+  for(const q of P){let k=Math.max(0,Math.min(1,(p-q.dl)/(1-q.dl)));k=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;const j=(1-k)*6+1.2;
+   const px=q.sx+(q.tx-q.sx)*k+Math.sin(tt*1.3+q.ph)*j,py=q.sy+(q.ty-q.sy)*k+Math.cos(tt*1.1+q.ph)*j;x.fillStyle=q.c;x.beginPath();x.arc(px,py,q.rd,0,6.283);x.fill();
+   if(q.rd>4){x.strokeStyle='rgba(255,194,61,.35)';x.beginPath();x.arc(px,py,q.rd+5+Math.sin(tt*3+q.ph)*2,0,6.283);x.stroke()}}
+  st.style.setProperty('--p',p.toFixed(3));if(run)requestAnimationFrame(draw)}
+ build();prog();addEventListener('resize',()=>{s=11;build();if(!run)draw(performance.now())});addEventListener('scroll',prog,{passive:true});
+ if(RM){p=1;draw(0)}else{new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(draw)}else if(!v)run=false}).observe(st)}})();
+/* snapshot mode for the home card images */
+const SN=new URLSearchParams(location.search).get('snap');if(SN)document.body.classList.add(SN=='heat'?'snap-heat':'snap','snap-'+SN)
+</script>
+</body></html>
